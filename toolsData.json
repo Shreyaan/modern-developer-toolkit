@@ -14,6 +14,13 @@
     "link": "https://better-auth.com/"
   },
   {
+    "tool": "BestJSON",
+    "category": "Dev Tooling",
+    "description": "Format and validate saved JSON responses in the browser while preserving original number tokens, without installing an application or creating an account.",
+    "pairedWith": "",
+    "link": "https://bestjson.com/"
+  },
+  {
     "tool": "Bunny CDN",
     "category": "CDN",
     "description": "Blazing-fast global CDN with ultra-low cost, flexible per-region pricing, and free SSL.",
